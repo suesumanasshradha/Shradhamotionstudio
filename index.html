@@ -423,7 +423,7 @@ PROJECTS.forEach((p, i) => {
       ${p.concept ? '<span class="tag">CONCEPT PROJECT</span>' : ''}
       ${playable ? `<button class="play" aria-label="Play ${p.title}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>PLAY</button>` : ''}
     </div>
-    <div class="cap"><span class="no">(${p.no})</span><h3>${p.title}</h3><p>${p.cat}</p>
+    <div class="cap"><span class="no">(${p.no})</span><h3>${p.title}</h3><p><em>${p.cat}</em></p>
       ${p.desc ? `<p>${p.desc}</p>` : ''}${p.url ? `<a href="${p.url}" target="_blank" rel="noopener">VIEW ↗</a>` : ''}
     </div>`;
   const AUTOPLAY = true;
